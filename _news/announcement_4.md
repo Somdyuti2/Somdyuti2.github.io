@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Our paper  "Flow-Guided Temporal Attention for Diffusion-Based Video Frame Interpolation" has been accepted at <a href='https://bmvc2026.bmva.org/'>BMVC 2026</a> 
+Our paper  "Flow-Guided Temporal Attention for Diffusion-Based Video Frame Interpolation" has been accepted at <a href='https://bmvc2026.bmva.org/'>BMVC 2026</a> \[ <a href='https://bmvc2026.bmva.org/proceedings/papers/paper_00660/'>paper</a>\]
